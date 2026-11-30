@@ -42,14 +42,33 @@ def test_ler_resultado_formato_longo():
     assert df["periodo"].eq(2022).all()
 
 
-def test_simbolos_do_sidra_viram_ausente():
+def test_sinais_convencionais_do_sidra():
+    # "-" é zero absoluto; "X", ".." e "..." são ausentes
     resposta = [{"id": "93", "resultados": [{"classificacoes": [], "series": [
         {"localidade": {"id": "3304557", "nome": "Rio"}, "serie": {"2022": "-"}},
         {"localidade": {"id": "3305703", "nome": "Sumidouro"}, "serie": {"2022": "X"}},
         {"localidade": {"id": "3300100", "nome": "Angra"}, "serie": {"2022": "167434"}},
+        {"localidade": {"id": "3300159", "nome": "Aperibé"}, "serie": {"2022": "..."}},
     ]}]}]
     df = sidra.ler_resultado(json.dumps(resposta))
-    assert df["valor"].isna().sum() == 2 and df["valor"].iloc[2] == 167434
+    assert df["valor"].iloc[0] == 0.0 and df["valor"].iloc[2] == 167434
+    assert df["valor"].iloc[[1, 3]].isna().all()
+
+
+def test_zero_absoluto_entra_como_zero_no_indicador():
+    # Vale do Paraíso (RO), tabela 6894: total 6.473 = "-" (rede como forma principal)
+    # + 130 + 6.343; o SIDRA publica "-" também no percentual. S1 deve ser 0, não ausente.
+    resposta = []
+    for var, total, alvo in (("382", "6473", "-"), ("1000382", "100.00", "-")):
+        resposta.append({"id": var, "resultados": [
+            {"classificacoes": [{"id": "1821", "categoria": {cat: ""}},
+                                {"id": "58", "categoria": {"95253": ""}},
+                                {"id": "86", "categoria": {"95251": ""}}],
+             "series": [{"localidade": {"id": "1101807", "nome": "Vale do Paraíso - RO"},
+                         "serie": {"2022": valor}}]}
+            for cat, valor in (("72129", total), ("72144", alvo))]})
+    out = ibge.calcular_indicador(ibge.INDICADORES_CENSO[0], sidra.ler_resultado(json.dumps(resposta)))
+    assert out["valor"].tolist() == [0.0]
 
 
 # ----------------------------------------------------------------- IBGE
@@ -116,3 +135,24 @@ def test_municipio_sem_contagem_fica_de_fora():
     df.loc[df["codigo_localidade"] == "3305703", "valor"] = float("nan")
     out = ibge.calcular_indicador(ind, df)
     assert out["codigo_municipio"].tolist() == ["3304557"]
+
+
+def test_url_malha_2022():
+    url = ibge.url_malha("municipio")
+    assert url.startswith("https://servicodados.ibge.gov.br/api/v3/malhas/paises/BR?")
+    assert "intrarregiao=municipio" in url and "periodo=2022" in url
+
+
+def test_uso_ocasional():
+    # valores publicados no SIDRA 4711 (variável 1000617), conferidos em 30/11/2026
+    out = ibge.calcular_uso_ocasional(_sidra(4711))
+    assert out.set_index("codigo_municipio")["pct_uso_ocasional"].round(2).to_dict() == {
+        "3300233": 32.54, "3304557": 3.12, "4323804": 70.71}
+
+
+def test_uso_ocasional_divergente_falha():
+    df = _sidra(4711)
+    alvo = (df["variavel"] == "617") & (df["c3"] == "60003") & (df["codigo_localidade"] == "3300233")
+    df.loc[alvo, "valor"] += 500
+    with pytest.raises(ibge.DivergenciaPublicacao):
+        ibge.calcular_uso_ocasional(df)

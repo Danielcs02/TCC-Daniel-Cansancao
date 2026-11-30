@@ -5,6 +5,10 @@ Os arquivos de dados não são versionados (ver `.gitignore`). A estrutura esper
 ```
 data/
   bruto/         arquivos como baixados das fontes oficiais, sem alteração
+    ibge/        respostas do SIDRA (JSON), lista de municípios e malhas de 2022 (GeoJSON)
+    cnes/        arquivos ST e PF do CNES (.dbc), um par por UF
+    inep/        TDI_2022_MUNICIPIOS.zip e AFD_2022_MUNICIPIOS.zip
+    anatel/      ibc.zip
   padronizado/   arquivos já convertidos para o formato comum, lidos pelo pipeline
 ```
 
@@ -29,4 +33,6 @@ data/
 | ano_referencia | inteiro | 2022 |
 | valor | número | percentuais entre 0 e 100 |
 
-Os ativos que baixam e geram esses arquivos a partir das fontes oficiais fazem parte da prova de conceito (ver roteiro no `README.md` da raiz).
+Os ativos do grupo `extracao` (`src/tcc/extracao.py`) baixam e geram esses arquivos a partir das fontes oficiais.
+
+**`padronizado/auxiliar_uso_ocasional.csv`**: variável auxiliar, fora do IIS e da tabela de fatos (`codigo_municipio`, `pct_uso_ocasional`), usada só no teste dos municípios turísticos. Origem em `docs/fontes.md`.

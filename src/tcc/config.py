@@ -18,6 +18,11 @@ def dir_padronizado() -> Path:
     return dir_dados() / "padronizado"
 
 
+def dir_resultados() -> Path:
+    """Pasta das tabelas, figuras e registros (``TCC_RESULTADOS_DIR``, padrão ``resultados``)."""
+    return Path(os.getenv("TCC_RESULTADOS_DIR", "resultados"))
+
+
 def escopo_uf() -> str | None:
     """Sigla da UF a extrair (prova de conceito: RJ) ou None para o país inteiro.
 

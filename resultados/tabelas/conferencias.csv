@@ -1,0 +1,4 @@
+conferencia,resultado,detalhe,municipios
+"IBGE: percentual calculado igual ao publicado (S1, S2, C2)",ok,"verificado município a município na extração; divergência acima de 0,01 p.p. interrompe o pipeline",5570
+Inep: MD5 das planilhas igual ao publicado no .zip,ok,verificado na leitura; divergência interrompe o pipeline,5570
+Anatel: Armação dos Búzios (3300233) com o maior IBC de 2022,ok,maior IBC: Armação dos Búzios (3300233) = 83.28,5570

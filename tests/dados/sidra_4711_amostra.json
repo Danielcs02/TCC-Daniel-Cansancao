@@ -1,0 +1,328 @@
+[
+ {
+  "id": "617",
+  "variavel": "Domicílios recenseados",
+  "unidade": "Domicílios",
+  "resultados": [
+   {
+    "classificacoes": [
+     {
+      "id": "3",
+      "nome": "Espécie",
+      "categoria": {
+       "59993": "Total"
+      }
+     }
+    ],
+    "series": [
+     {
+      "localidade": {
+       "id": "3300233",
+       "nivel": {
+        "id": "N6",
+        "nome": "Município"
+       },
+       "nome": "Armação dos Búzios (RJ)"
+      },
+      "serie": {
+       "2022": "27542"
+      }
+     },
+     {
+      "localidade": {
+       "id": "4323804",
+       "nivel": {
+        "id": "N6",
+        "nome": "Município"
+       },
+       "nome": "Xangri-lá (RS)"
+      },
+      "serie": {
+       "2022": "23058"
+      }
+     },
+     {
+      "localidade": {
+       "id": "3304557",
+       "nivel": {
+        "id": "N6",
+        "nome": "Município"
+       },
+       "nome": "Rio de Janeiro (RJ)"
+      },
+      "serie": {
+       "2022": "2920214"
+      }
+     }
+    ]
+   },
+   {
+    "classificacoes": [
+     {
+      "id": "3",
+      "nome": "Espécie",
+      "categoria": {
+       "2504": "Particular permanente"
+      }
+     }
+    ],
+    "series": [
+     {
+      "localidade": {
+       "id": "3300233",
+       "nivel": {
+        "id": "N6",
+        "nome": "Município"
+       },
+       "nome": "Armação dos Búzios (RJ)"
+      },
+      "serie": {
+       "2022": "27177"
+      }
+     },
+     {
+      "localidade": {
+       "id": "4323804",
+       "nivel": {
+        "id": "N6",
+        "nome": "Município"
+       },
+       "nome": "Xangri-lá (RS)"
+      },
+      "serie": {
+       "2022": "23045"
+      }
+     },
+     {
+      "localidade": {
+       "id": "3304557",
+       "nivel": {
+        "id": "N6",
+        "nome": "Município"
+       },
+       "nome": "Rio de Janeiro (RJ)"
+      },
+      "serie": {
+       "2022": "2916307"
+      }
+     }
+    ]
+   },
+   {
+    "classificacoes": [
+     {
+      "id": "3",
+      "nome": "Espécie",
+      "categoria": {
+       "60003": "Particular permanente não ocupado - uso ocasional"
+      }
+     }
+    ],
+    "series": [
+     {
+      "localidade": {
+       "id": "3300233",
+       "nivel": {
+        "id": "N6",
+        "nome": "Município"
+       },
+       "nome": "Armação dos Búzios (RJ)"
+      },
+      "serie": {
+       "2022": "8961"
+      }
+     },
+     {
+      "localidade": {
+       "id": "4323804",
+       "nivel": {
+        "id": "N6",
+        "nome": "Município"
+       },
+       "nome": "Xangri-lá (RS)"
+      },
+      "serie": {
+       "2022": "16304"
+      }
+     },
+     {
+      "localidade": {
+       "id": "3304557",
+       "nivel": {
+        "id": "N6",
+        "nome": "Município"
+       },
+       "nome": "Rio de Janeiro (RJ)"
+      },
+      "serie": {
+       "2022": "90992"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "1000617",
+  "variavel": "Domicílios recenseados - percentual do total geral",
+  "unidade": "Percentual",
+  "resultados": [
+   {
+    "classificacoes": [
+     {
+      "id": "3",
+      "nome": "Espécie",
+      "categoria": {
+       "59993": "Total"
+      }
+     }
+    ],
+    "series": [
+     {
+      "localidade": {
+       "id": "3300233",
+       "nivel": {
+        "id": "N6",
+        "nome": "Município"
+       },
+       "nome": "Armação dos Búzios (RJ)"
+      },
+      "serie": {
+       "2022": "100.00"
+      }
+     },
+     {
+      "localidade": {
+       "id": "4323804",
+       "nivel": {
+        "id": "N6",
+        "nome": "Município"
+       },
+       "nome": "Xangri-lá (RS)"
+      },
+      "serie": {
+       "2022": "100.00"
+      }
+     },
+     {
+      "localidade": {
+       "id": "3304557",
+       "nivel": {
+        "id": "N6",
+        "nome": "Município"
+       },
+       "nome": "Rio de Janeiro (RJ)"
+      },
+      "serie": {
+       "2022": "100.00"
+      }
+     }
+    ]
+   },
+   {
+    "classificacoes": [
+     {
+      "id": "3",
+      "nome": "Espécie",
+      "categoria": {
+       "2504": "Particular permanente"
+      }
+     }
+    ],
+    "series": [
+     {
+      "localidade": {
+       "id": "3300233",
+       "nivel": {
+        "id": "N6",
+        "nome": "Município"
+       },
+       "nome": "Armação dos Búzios (RJ)"
+      },
+      "serie": {
+       "2022": "98.67"
+      }
+     },
+     {
+      "localidade": {
+       "id": "4323804",
+       "nivel": {
+        "id": "N6",
+        "nome": "Município"
+       },
+       "nome": "Xangri-lá (RS)"
+      },
+      "serie": {
+       "2022": "99.94"
+      }
+     },
+     {
+      "localidade": {
+       "id": "3304557",
+       "nivel": {
+        "id": "N6",
+        "nome": "Município"
+       },
+       "nome": "Rio de Janeiro (RJ)"
+      },
+      "serie": {
+       "2022": "99.87"
+      }
+     }
+    ]
+   },
+   {
+    "classificacoes": [
+     {
+      "id": "3",
+      "nome": "Espécie",
+      "categoria": {
+       "60003": "Particular permanente não ocupado - uso ocasional"
+      }
+     }
+    ],
+    "series": [
+     {
+      "localidade": {
+       "id": "3300233",
+       "nivel": {
+        "id": "N6",
+        "nome": "Município"
+       },
+       "nome": "Armação dos Búzios (RJ)"
+      },
+      "serie": {
+       "2022": "32.54"
+      }
+     },
+     {
+      "localidade": {
+       "id": "4323804",
+       "nivel": {
+        "id": "N6",
+        "nome": "Município"
+       },
+       "nome": "Xangri-lá (RS)"
+      },
+      "serie": {
+       "2022": "70.71"
+      }
+     },
+     {
+      "localidade": {
+       "id": "3304557",
+       "nivel": {
+        "id": "N6",
+        "nome": "Município"
+       },
+       "nome": "Rio de Janeiro (RJ)"
+      },
+      "serie": {
+       "2022": "3.12"
+      }
+     }
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,91 @@
+recorte_tipo,recorte,x,y,rho,p_valor,n
+Brasil,Brasil,iis,C1,0.575627,0,5570
+Brasil,Brasil,iis,C2,0.544502,0,5570
+Brasil,Brasil,saneamento,C1,0.55698,0,5570
+Brasil,Brasil,saneamento,C2,0.468719,2.61689e-302,5570
+Brasil,Brasil,saude,C1,0.132898,2.26998e-23,5570
+Brasil,Brasil,saude,C2,0.155692,1.46065e-31,5570
+Brasil,Brasil,educacao,C1,0.474743,3.74581e-311,5570
+Brasil,Brasil,educacao,C2,0.531409,0,5570
+Brasil,Brasil,C1,C2,0.634156,0,5570
+regiao,Norte,iis,C1,0.466342,1.11577e-25,450
+regiao,Norte,iis,C2,0.566103,1.7198e-39,450
+regiao,Norte,saneamento,C1,0.32862,8.59828e-13,450
+regiao,Norte,saneamento,C2,0.2095,7.40738e-06,450
+regiao,Norte,saude,C1,0.148437,0.00159089,450
+regiao,Norte,saude,C2,0.303477,4.84838e-11,450
+regiao,Norte,educacao,C1,0.510289,3.3233e-31,450
+regiao,Norte,educacao,C2,0.710693,1.98734e-70,450
+regiao,Norte,C1,C2,0.547766,1.35083e-36,450
+regiao,Nordeste,iis,C1,0.327696,3.57316e-46,1794
+regiao,Nordeste,iis,C2,0.376936,1.16269e-61,1794
+regiao,Nordeste,saneamento,C1,0.351731,2.17556e-53,1794
+regiao,Nordeste,saneamento,C2,0.32698,5.73262e-46,1794
+regiao,Nordeste,saude,C1,-0.0588621,0.0126467,1794
+regiao,Nordeste,saude,C2,0.0827202,0.000452787,1794
+regiao,Nordeste,educacao,C1,0.295643,1.62604e-37,1794
+regiao,Nordeste,educacao,C2,0.336395,1.03577e-48,1794
+regiao,Nordeste,C1,C2,0.366325,4.35068e-58,1794
+regiao,Sudeste,iis,C1,0.507936,4.27763e-110,1668
+regiao,Sudeste,iis,C2,0.56298,4.3757e-140,1668
+regiao,Sudeste,saneamento,C1,0.605113,3.60301e-167,1668
+regiao,Sudeste,saneamento,C2,0.661582,1.5827e-210,1668
+regiao,Sudeste,saude,C1,0.0999543,4.32431e-05,1668
+regiao,Sudeste,saude,C2,0.0816456,0.000845129,1668
+regiao,Sudeste,educacao,C1,0.173127,1.08548e-12,1668
+regiao,Sudeste,educacao,C2,0.257159,1.33498e-26,1668
+regiao,Sudeste,C1,C2,0.684129,1.31152e-230,1668
+regiao,Sul,iis,C1,0.479681,1.47674e-69,1191
+regiao,Sul,iis,C2,0.395411,7.39233e-46,1191
+regiao,Sul,saneamento,C1,0.505113,4.05862e-78,1191
+regiao,Sul,saneamento,C2,0.382526,8.56127e-43,1191
+regiao,Sul,saude,C1,0.102495,0.000395901,1191
+regiao,Sul,saude,C2,0.0996248,0.000575092,1191
+regiao,Sul,educacao,C1,0.178138,5.98489e-10,1191
+regiao,Sul,educacao,C2,0.24378,1.42263e-17,1191
+regiao,Sul,C1,C2,0.531888,5.99663e-88,1191
+regiao,Centro-Oeste,iis,C1,0.515998,3.91074e-33,467
+regiao,Centro-Oeste,iis,C2,0.324488,6.53191e-13,467
+regiao,Centro-Oeste,saneamento,C1,0.62961,6.16809e-53,467
+regiao,Centro-Oeste,saneamento,C2,0.332179,1.71278e-13,467
+regiao,Centro-Oeste,saude,C1,-0.0250892,0.588636,467
+regiao,Centro-Oeste,saude,C2,-0.0767247,0.0977153,467
+regiao,Centro-Oeste,educacao,C1,0.249385,4.72565e-08,467
+regiao,Centro-Oeste,educacao,C2,0.273246,1.92865e-09,467
+regiao,Centro-Oeste,C1,C2,0.446356,3.01836e-24,467
+porte,até 20 mil,iis,C1,0.47751,3.71582e-219,3861
+porte,até 20 mil,iis,C2,0.413889,1.08336e-159,3861
+porte,até 20 mil,saneamento,C1,0.415315,6.87195e-161,3861
+porte,até 20 mil,saneamento,C2,0.306354,1.08739e-84,3861
+porte,até 20 mil,saude,C1,0.056111,0.000486307,3861
+porte,até 20 mil,saude,C2,0.0552127,0.000598578,3861
+porte,até 20 mil,educacao,C1,0.452376,3.85591e-194,3861
+porte,até 20 mil,educacao,C2,0.474162,1.05614e-215,3861
+porte,até 20 mil,C1,C2,0.498892,3.7686e-242,3861
+porte,20 mil a 100 mil,iis,C1,0.744015,2.48916e-245,1390
+porte,20 mil a 100 mil,iis,C2,0.715086,4.38014e-218,1390
+porte,20 mil a 100 mil,saneamento,C1,0.66443,9.1153e-178,1390
+porte,20 mil a 100 mil,saneamento,C2,0.623425,1.64503e-150,1390
+porte,20 mil a 100 mil,saude,C1,0.490262,6.05562e-85,1390
+porte,20 mil a 100 mil,saude,C2,0.438978,1.47367e-66,1390
+porte,20 mil a 100 mil,educacao,C1,0.656211,5.83265e-172,1390
+porte,20 mil a 100 mil,educacao,C2,0.683513,5.45423e-192,1390
+porte,20 mil a 100 mil,C1,C2,0.797931,1.81028e-307,1390
+porte,100 mil a 500 mil,iis,C1,0.644809,4.54107e-34,278
+porte,100 mil a 500 mil,iis,C2,0.573128,1.13311e-25,278
+porte,100 mil a 500 mil,saneamento,C1,0.518681,1.51409e-20,278
+porte,100 mil a 500 mil,saneamento,C2,0.514295,3.58175e-20,278
+porte,100 mil a 500 mil,saude,C1,0.569625,2.58813e-25,278
+porte,100 mil a 500 mil,saude,C2,0.341566,5.03075e-09,278
+porte,100 mil a 500 mil,educacao,C1,0.448341,3.75156e-15,278
+porte,100 mil a 500 mil,educacao,C2,0.546737,4.52392e-23,278
+porte,100 mil a 500 mil,C1,C2,0.658243,6.68585e-36,278
+porte,acima de 500 mil,iis,C1,0.68223,8.99939e-07,41
+porte,acima de 500 mil,iis,C2,0.690418,5.88235e-07,41
+porte,acima de 500 mil,saneamento,C1,0.489895,0.00114955,41
+porte,acima de 500 mil,saneamento,C2,0.5223,0.000460444,41
+porte,acima de 500 mil,saude,C1,0.662659,2.35881e-06,41
+porte,acima de 500 mil,saude,C2,0.547656,0.000210557,41
+porte,acima de 500 mil,educacao,C1,0.599129,3.49262e-05,41
+porte,acima de 500 mil,educacao,C2,0.745993,2.17332e-08,41
+porte,acima de 500 mil,C1,C2,0.625958,1.20359e-05,41

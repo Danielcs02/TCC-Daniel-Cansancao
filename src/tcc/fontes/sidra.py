@@ -14,9 +14,12 @@ import pandas as pd
 
 URL_BASE = "https://servicodados.ibge.gov.br/api/v3/agregados"
 
-# Símbolos que o SIDRA usa no lugar de um número (dado inexistente, omitido
-# para não identificar o informante, não aplicável etc.). Viram ausentes.
-SIMBOLOS_SEM_VALOR = {"-", "..", "...", "X", "x", ""}
+# Sinais convencionais do SIDRA. "-" é zero absoluto (dado numérico igual a zero,
+# não resultante de arredondamento) e vira 0. Os demais indicam dado não
+# aplicável ("..") ou não disponível ("..."), ou omitido para não identificar o
+# informante ("X"), e viram ausentes.
+ZERO_ABSOLUTO = "-"
+SIMBOLOS_SEM_VALOR = {"..", "...", "X", "x", ""}
 
 
 def localidades_municipios(codigo_uf: int | None = None) -> str:
@@ -71,4 +74,6 @@ def ler_resultado(conteudo: str | bytes | Path | list) -> pd.DataFrame:
 def _numero(valor: str | None) -> float:
     if valor is None or valor.strip() in SIMBOLOS_SEM_VALOR:
         return float("nan")
+    if valor.strip() == ZERO_ABSOLUTO:
+        return 0.0
     return float(valor)

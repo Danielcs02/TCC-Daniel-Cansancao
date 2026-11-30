@@ -1,0 +1,6 @@
+teste,comparacao,n,estatistica,p_valor,n_grupo,n_demais,mediana_grupo,mediana_demais,media_grupo,media_demais,efeito_bisserial
+spearman,pct_uso_ocasional x diferenca_percentis_C1_C2,5570,0.0152588,0.254866,,,,,,,
+spearman,pct_uso_ocasional x percentil_C1,5570,-0.23198,6.02904e-69,,,,,,,
+spearman,pct_uso_ocasional x percentil_C2,5570,-0.235098,8.15872e-71,,,,,,,
+mann_whitney_unilateral,pct_uso_ocasional: quadrante alvo (C1) x demais,5570,1.68453e+06,0.999852,763,4807,7.60289,8.62592,10.5312,10.1643,-0.0814343
+mann_whitney_unilateral,pct_uso_ocasional: quadrante alvo (C2) x demais,5570,1.98131e+06,0.913652,868,4702,8.0786,8.48917,10.578,10.1475,-0.0290861

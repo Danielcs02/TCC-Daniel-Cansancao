@@ -43,3 +43,12 @@ def test_sha256(tmp_path):
     arquivo = tmp_path / "a.txt"
     arquivo.write_bytes(b"abc")
     assert sha256(arquivo) == "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad"
+
+
+def test_lote_ftp_pula_arquivos_ja_gravados(tmp_path):
+    from tcc.fontes.download import baixar_ftp_lote
+
+    existente = tmp_path / "STRJ2212.dbc"
+    existente.write_bytes(b"x")
+    # nenhuma conexão é aberta porque o arquivo já existe
+    assert baixar_ftp_lote([("ftp://servidor.invalido/pasta/STRJ2212.dbc", existente)]) == {}
