@@ -30,12 +30,23 @@ Nas tabelas 6894, 7555 e 9942 são usadas as categorias "Total" de grupo de idad
 
 Observações:
 
+- **Sinais convencionais do SIDRA.** O sinal "-" é zero absoluto (dado numérico igual a zero, não resultante de arredondamento) e entra como 0; "X" (omitido para não identificar o informante), ".." (não se aplica) e "..." (não disponível) entram como ausentes. Na execução nacional, 8 municípios têm "-" em S1 (nenhum morador com rede geral como forma principal de abastecimento; por exemplo, Vale do Paraíso, RO: total 6.473 = 0 + 130 + 6.343) e 25 têm "-" em S2. Esses municípios entram no IIS com valor 0, e não como ausentes; tratá-los como ausentes tiraria do índice justamente os casos de pior infraestrutura.
 - **Moradores, não domicílios.** As tabelas 6803, 6805 e 9936 trazem os mesmos temas contados em domicílios; foram preteridas porque os indicadores do Quadro 1 são definidos em moradores.
 - **S1, rede geral como forma principal.** O Censo 2022 separa quem tem ligação à rede geral e a usa como forma principal (72144) de quem tem ligação mas usa principalmente outra forma (72145). O indicador usa só a primeira, que é o recorte destacado pelo IBGE na divulgação. Para o Brasil: 82,89% (72144) contra 86,60% somando as duas.
 - **C2 vem da amostra.** O total de moradores da tabela 9942 no Brasil (202.122.010) difere do total do universo nas tabelas 6894 e 7555 (202.083.020), o que é esperado para resultados expandidos da amostra.
 - **Lista de municípios.** A base do `dim_municipio` é a tabela 4714 (5.570 municípios em 2022). Nome, UF e região vêm da API de localidades (https://servicodados.ibge.gov.br/api/v1/localidades/municipios?view=nivelado), que já lista 5.571 municípios por incluir Boa Esperança do Norte (MT), instalado depois do Censo; esse município fica de fora.
 
 **Conferência.** Os percentuais são calculados a partir das contagens de moradores e comparados, município a município, com o percentual publicado pelo próprio IBGE na mesma tabela (variável 1000382); diferenças acima de 0,01 ponto percentual interrompem o pipeline. Valores conferidos (Brasil): S1 82,89%, S2 62,51%, C2 89,36%. Rio de Janeiro (3304557): S1 98,25%, S2 94,55%, C2 92,29%; população 6.211.223. População do estado do RJ: 16.055.174.
+
+## Variável auxiliar: domicílios de uso ocasional (fora do IIS)
+
+Usada só no teste da hipótese de que o IBC fica alto, em relação ao acesso domiciliar à Internet, em municípios com muita população flutuante (turísticos). Não entra no IIS nem na tabela de fatos; fica em `data/padronizado/auxiliar_uso_ocasional.csv`. O código está em `src/tcc/fontes/ibge.py` (`calcular_uso_ocasional`).
+
+| Uso | Tabela | Variável | Categorias | Link |
+|---|---|---|---|---|
+| % de domicílios de uso ocasional | 4711: Domicílios recenseados, por espécie (Censo 2022) | 617 (domicílios recenseados) | classificação 3 (espécie): numerador 60003 ("particular permanente não ocupado, uso ocasional"), denominador 59993 (total) | https://sidra.ibge.gov.br/tabela/4711 |
+
+Consultada pela API de agregados do IBGE em 30/11/2026. O denominador é o total de domicílios recenseados, o mesmo do percentual publicado pelo IBGE (variável 1000617); o cálculo é conferido município a município contra esse percentual, com a mesma tolerância de S1, S2 e C2. Valores conferidos: Brasil 7,36%; Armação dos Búzios (3300233) 32,54%; Xangri-lá (4323804) 70,71%; Rio de Janeiro (3304557) 3,12%.
 
 ## Arquivos do Inep usados
 

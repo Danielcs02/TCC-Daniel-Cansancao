@@ -28,6 +28,15 @@ from tcc.fontes import sidra
 
 URL_LOCALIDADES = "https://servicodados.ibge.gov.br/api/v1/localidades/municipios?view=nivelado"
 
+# Malhas territoriais de 2022 (API de malhas v3), usadas só nos mapas.
+URL_MALHAS = "https://servicodados.ibge.gov.br/api/v3/malhas/paises/BR"
+
+
+def url_malha(intrarregiao: str) -> str:
+    """Malha do Brasil subdividida em ``municipio`` ou ``UF``, versão de 2022, em GeoJSON."""
+    return (f"{URL_MALHAS}?intrarregiao={intrarregiao}&formato=application/vnd.geo%2Bjson"
+            f"&qualidade=intermediaria&periodo={catalogo.ANO_REFERENCIA}")
+
 TABELA_POPULACAO = 4714
 VARIAVEL_POPULACAO = 93
 
@@ -174,3 +183,49 @@ def _conferir_com_publicado(ind: IndicadorCenso, calculado: pd.Series,
         raise DivergenciaPublicacao(
             f"{ind.codigo}: {len(divergentes)} município(s) divergem do percentual publicado; "
             f"exemplos: {divergentes.head().to_dict('index')}")
+
+
+# ---------------------------------------------------------------- variável auxiliar
+
+# Tabela 4711 (Domicílios recenseados, por espécie), Censo 2022. Usada só no teste da
+# hipótese de população flutuante nos municípios turísticos; fica fora do IIS e da
+# tabela de fatos.
+TABELA_DOMICILIOS = 4711
+VARIAVEL_DOMICILIOS = 617
+VARIAVEL_DOMICILIOS_PCT = 1000617
+CLASSE_ESPECIE = 3
+ESPECIE_TOTAL = 59993           # total de domicílios recenseados
+ESPECIE_USO_OCASIONAL = 60003   # particular permanente não ocupado, de uso ocasional
+
+
+def url_uso_ocasional(codigo_uf: int | None) -> str:
+    return sidra.url_agregado(
+        TABELA_DOMICILIOS, catalogo.ANO_REFERENCIA,
+        [VARIAVEL_DOMICILIOS, VARIAVEL_DOMICILIOS_PCT], sidra.localidades_municipios(codigo_uf),
+        {CLASSE_ESPECIE: [ESPECIE_TOTAL, ESPECIE_USO_OCASIONAL]})
+
+
+def calcular_uso_ocasional(resultado: pd.DataFrame) -> pd.DataFrame:
+    """Percentual de domicílios de uso ocasional sobre o total de domicílios recenseados.
+
+    Conferido município a município contra o percentual publicado pelo IBGE na
+    mesma tabela (variável 1000617, que usa o mesmo denominador).
+    """
+    col = f"c{CLASSE_ESPECIE}"
+    cont = resultado[resultado["variavel"] == str(VARIAVEL_DOMICILIOS)]
+    largo = cont.pivot(index="codigo_localidade", columns=col, values="valor")
+    total = largo[str(ESPECIE_TOTAL)]
+    pct = (largo[str(ESPECIE_USO_OCASIONAL)] / total * 100).where(total > 0)
+
+    pub = resultado[(resultado["variavel"] == str(VARIAVEL_DOMICILIOS_PCT))
+                    & (resultado[col] == str(ESPECIE_USO_OCASIONAL))]
+    pub = pub.set_index("codigo_localidade")["valor"]
+    comp = pd.concat({"calculado": pct, "publicado": pub}, axis=1).dropna()
+    divergentes = comp[(comp["calculado"] - comp["publicado"]).abs() > TOLERANCIA_PCT + 1e-9]
+    if not divergentes.empty:
+        raise DivergenciaPublicacao(
+            f"uso ocasional: {len(divergentes)} município(s) divergem do percentual publicado")
+
+    pct = pct.dropna()
+    return pd.DataFrame({"codigo_municipio": pct.index.astype(str),
+                         "pct_uso_ocasional": pct.to_numpy()})

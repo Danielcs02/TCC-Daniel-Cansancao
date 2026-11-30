@@ -1,0 +1,41 @@
+codigo_municipio,nome,uf,regiao,porte,populacao,C1,C2,iis,grupo,distancia_percentis,percentil_conectividade,percentil_iis
+3500600,Águas de São Pedro,SP,Sudeste,até 20 mil,2780,67.81,95.7899,0.827771,10 maiores IIS,,,
+3123403,Doresópolis,MG,Sudeste,até 20 mil,1461,41.96,84.1889,0.823762,10 maiores IIS,,,
+3546256,Santa Cruz da Esperança,SP,Sudeste,até 20 mil,2116,67.21,88.8469,0.820988,10 maiores IIS,,,
+3516853,Gavião Peixoto,SP,Sudeste,até 20 mil,4702,71.09,86.1519,0.81044,10 maiores IIS,,,
+3537156,Pedrinhas Paulista,SP,Sudeste,até 20 mil,2804,66.52,91.6191,0.803265,10 maiores IIS,,,
+3534104,Oriente,SP,Sudeste,até 20 mil,6085,64.66,89.505,0.792777,10 maiores IIS,,,
+3514957,Embaúba,SP,Sudeste,até 20 mil,2323,59.58,89.7116,0.790211,10 maiores IIS,,,
+3205309,Vitória,ES,Sudeste,100 mil a 500 mil,322869,73.39,95.0229,0.789694,10 maiores IIS,,,
+3524709,Jaguariúna,SP,Sudeste,20 mil a 100 mil,59347,73.29,94.46,0.788899,10 maiores IIS,,,
+3548807,São Caetano do Sul,SP,Sudeste,100 mil a 500 mil,165655,73.66,96.5935,0.788843,10 maiores IIS,,,
+1303502,Pauini,AM,Norte,até 20 mil,19373,22.81,48.9986,0.0876337,10 menores IIS,,,
+1505809,Portel,PA,Norte,20 mil a 100 mil,62503,27.02,52.4166,0.108995,10 menores IIS,,,
+1500701,Anajás,PA,Norte,20 mil a 100 mil,28011,17.65,53.389,0.121959,10 menores IIS,,,
+1505486,Pacajá,PA,Norte,20 mil a 100 mil,41097,41.07,66.6699,0.125984,10 menores IIS,,,
+1200302,Feijó,AC,Norte,20 mil a 100 mil,35426,48.57,48.2462,0.130084,10 menores IIS,,,
+1502806,Curralinho,PA,Norte,20 mil a 100 mil,33903,16.9,51.8989,0.140613,10 menores IIS,,,
+1600501,Oiapoque,AP,Norte,20 mil a 100 mil,27482,55.26,68.2751,0.149494,10 menores IIS,,,
+1301951,Itamarati,AM,Norte,até 20 mil,10937,27.25,62.7875,0.152877,10 menores IIS,,,
+2109809,Santa Helena,MA,Nordeste,20 mil a 100 mil,41561,46.74,67.2724,0.156492,10 menores IIS,,,
+1500859,Anapu,PA,Norte,20 mil a 100 mil,31850,46.44,76.8093,0.158576,10 menores IIS,,,
+2703601,Japaratinga,AL,Nordeste,até 20 mil,9219,65.46,82.0362,0.243969,"alta conectividade (C1), baixa infraestrutura: maior distância",59.0276,84.219,1.90305
+4305454,Cidreira,RS,Sul,até 20 mil,17071,74.51,91.3049,0.38632,"alta conectividade (C1), baixa infraestrutura: maior distância",58.9774,99.3357,17.684
+1600303,Macapá,AP,Norte,100 mil a 500 mil,442933,68.37,91.2248,0.361873,"alta conectividade (C1), baixa infraestrutura: maior distância",55.3202,91.2208,13.1059
+4202057,Balneário Barra do Sul,SC,Sul,até 20 mil,14912,73.78,93.8754,0.418328,"alta conectividade (C1), baixa infraestrutura: maior distância",54.4474,98.9497,26.158
+1600600,Santana,AP,Norte,100 mil a 500 mil,107618,66.69,89.4807,0.350822,"alta conectividade (C1), baixa infraestrutura: maior distância",54.338,87.675,10.8438
+4321436,Terra de Areia,RS,Sul,até 20 mil,10334,68.01,88.4627,0.367713,"alta conectividade (C1), baixa infraestrutura: maior distância",54.1671,90.6194,14.1652
+3305505,Saquarema,RJ,Sudeste,20 mil a 100 mil,89559,70.41,92.4294,0.396673,"alta conectividade (C1), baixa infraestrutura: maior distância",54.1409,95.1526,20.1257
+4200606,Águas Mornas,SC,Sul,até 20 mil,6743,68.57,89.7227,0.377038,"alta conectividade (C1), baixa infraestrutura: maior distância",53.9809,91.6607,15.6732
+1200252,Epitaciolândia,AC,Norte,até 20 mil,18757,66.11,80.2061,0.35063,"alta conectividade (C1), baixa infraestrutura: maior distância",53.4649,86.3465,10.7899
+3305703,Sumidouro,RJ,Sudeste,até 20 mil,15206,65.82,90.8654,0.347222,"alta conectividade (C1), baixa infraestrutura: maior distância",53.3059,85.5386,10.2693
+1101435,Nova União,RO,Norte,até 20 mil,6200,46.17,94.336,0.301166,"alta conectividade (C2), baixa infraestrutura: maior distância",63.602,94.7935,4.8474
+5214002,Mozarlândia,GO,Centro-Oeste,até 20 mil,14750,59.31,96.3431,0.363192,"alta conectividade (C2), baixa infraestrutura: maior distância",61.4047,99.2998,13.3932
+1101559,Teixeirópolis,RO,Norte,até 20 mil,4256,51.7,92.7867,0.283889,"alta conectividade (C2), baixa infraestrutura: maior distância",59.6752,87.5583,3.62657
+5108600,Vila Rica,MT,Centro-Oeste,até 20 mil,19888,48.32,92.5738,0.281682,"alta conectividade (C2), baixa infraestrutura: maior distância",59.1333,86.4632,3.44704
+4215653,Santa Rosa do Sul,SC,Sul,até 20 mil,9792,62.7,95.5665,0.377661,"alta conectividade (C2), baixa infraestrutura: maior distância",59.0092,98.1508,15.8887
+4212254,Passo de Torres,SC,Sul,até 20 mil,12897,61.07,97.3743,0.396328,"alta conectividade (C2), baixa infraestrutura: maior distância",58.2541,99.9461,20.018
+4302238,Boa Vista do Incra,RS,Sul,até 20 mil,2271,52.14,95.2004,0.387534,"alta conectividade (C2), baixa infraestrutura: maior distância",57.0894,97.307,18.0431
+4215679,Santa Terezinha,SC,Sul,até 20 mil,8066,46.4,93.9368,0.369667,"alta conectividade (C2), baixa infraestrutura: maior distância",55.7553,92.9982,14.5063
+4204194,Chapadão do Lageado,SC,Sul,até 20 mil,2950,40.94,94.0339,0.375181,"alta conectividade (C2), baixa infraestrutura: maior distância",55.5721,93.447,15.3501
+1508407,Xinguara,PA,Norte,20 mil a 100 mil,52893,55.69,91.6896,0.29106,"alta conectividade (C2), baixa infraestrutura: maior distância",55.3824,81.1131,4.18312

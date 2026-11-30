@@ -12,7 +12,8 @@ def test_definicoes_carregam():
     assert {"fato_indicador_municipal", "iis", "sensibilidade", "quadrantes",
             "padronizado_dim_municipio", "padronizado_censo",
             "padronizado_inep", "padronizado_cnes",
-            "padronizado_anatel"} <= nomes
+            "padronizado_anatel", "tabelas_resultados", "figuras_resultados",
+            "carga_postgres"} <= nomes
 
 
 def test_pipeline_ponta_a_ponta(tmp_path, monkeypatch, largo):

@@ -15,6 +15,10 @@ fonte oficial e geram os arquivos de ``data/padronizado`` (formato em
     padronizado_censo, padronizado_inep, padronizado_cnes, padronizado_anatel
         -> fato_indicador_municipal
 
+Os ativos de resultados (``tcc.resultados``) gravam tabelas e figuras em
+``resultados/`` (grupo ``resultados``) e carregam o banco (grupo ``banco``).
+Para rodar tudo com registro de tempos: ``python -m tcc.executar``.
+
 Execute com ``dagster dev`` na raiz do repositório.
 """
 
@@ -22,7 +26,7 @@ import pandas as pd
 from dagster import (AssetExecutionContext, Definitions, MetadataValue, asset,
                      load_assets_from_current_module, load_assets_from_modules)
 
-from tcc import catalogo, config, extracao, indice, municipio, qualidade
+from tcc import catalogo, config, extracao, indice, municipio, qualidade, resultados
 
 GRUPO = "tcc"
 
@@ -108,6 +112,6 @@ def quadrantes(indicadores_largo: pd.DataFrame, iis: pd.DataFrame) -> pd.DataFra
     })
 
 
-ATIVOS = [*load_assets_from_current_module(), *load_assets_from_modules([extracao])]
+ATIVOS = [*load_assets_from_current_module(), *load_assets_from_modules([extracao, resultados])]
 
 defs = Definitions(assets=ATIVOS)

@@ -25,6 +25,10 @@ dependencies = [
 [project.optional-dependencies]
 painel = ["streamlit>=1.35", "plotly>=5.20", "geopandas>=0.14"]
 dev = ["pytest>=8.0", "dagster-webserver>=1.9"]
+resultados = [
+    "geopandas>=0.14",
+    "matplotlib>=3.8",
+]
 
 [tool.setuptools.packages.find]
 where = ["src"]

@@ -1,0 +1,9 @@
+cenario,spearman,deslocamento_medio,peso_pca_saneamento,peso_pca_saude,peso_pca_educacao
+agregacao_geometrica,0.958841,337.036,,,
+pesos_pca,0.994452,122.395,0.376525,0.244204,0.379271
+sem_S1,0.954481,349.355,,,
+sem_S2,0.908015,537.468,,,
+sem_H1,0.955919,334.966,,,
+sem_H2,0.911647,487.234,,,
+sem_E1,0.974877,264.537,,,
+sem_E2,0.969423,288.232,,,

@@ -57,3 +57,14 @@ Por orientação do professor, o agrupamento por k-means saiu do escopo. A pergu
 | Banco | PostgreSQL 16 com PostGIS, em Docker | reprodutível localmente, sem serviço pago |
 | Qualidade | Pandera | regras declarativas, todos os erros reportados de uma vez |
 | Painel | Streamlit e Plotly | código versionado no mesmo repositório |
+
+## 10. Escolhas da análise de resultados
+
+| Ponto | Escolha | Motivo |
+|---|---|---|
+| Quadrantes por região e porte | a classificação usa as medianas **nacionais**; os recortes só contam quantos municípios de cada grupo caem em cada quadrante | recalcular medianas por recorte mudaria o significado de "alta" e "baixa" entre as tabelas |
+| Correlações por recorte | Spearman com os casos completos de cada par (por isso o n varia entre pares) | não há imputação (seção 7); cada par usa todo dado disponível |
+| "Maior distância das medianas" (municípios em destaque) | distância euclidiana, em percentis (0 a 100), do ponto (50, 50) no plano conectividade × IIS | põe conectividade e IIS na mesma escala sem depender das unidades de cada um |
+| H2 por município | o médico conta uma vez em cada município onde tem vínculo | o indicador mede a disponibilidade no município; o TabNet põe cada médico num único município e por isso dá valores menores (ver `docs/fontes.md`) |
+| Mapas | malha municipal do IBGE de 2022 (API de malhas, qualidade intermediária), a mesma data de referência dos dados | evita municípios criados depois de 2022 e geometrias de outra versão |
+| Cores das figuras | IIS em escala de uma só matiz; quadrantes em esquema bivariado 2×2 (matiz = conectividade, intensidade = infraestrutura); dispersões em painéis por região | combinações validadas para leitura por pessoas com daltonismo e em impressão |

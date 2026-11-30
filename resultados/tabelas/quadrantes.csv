@@ -1,0 +1,81 @@
+recorte_tipo,recorte,conectividade,quadrante,municipios,percentual
+Brasil,Brasil,C1,"alta conectividade, alta infraestrutura social",2021,36.2837
+Brasil,Brasil,C1,"alta conectividade, baixa infraestrutura social",763,13.6984
+Brasil,Brasil,C1,"baixa conectividade, alta infraestrutura social",764,13.7163
+Brasil,Brasil,C1,"baixa conectividade, baixa infraestrutura social",2022,36.3016
+Brasil,Brasil,C2,"alta conectividade, alta infraestrutura social",1917,34.4165
+Brasil,Brasil,C2,"alta conectividade, baixa infraestrutura social",868,15.5835
+Brasil,Brasil,C2,"baixa conectividade, alta infraestrutura social",868,15.5835
+Brasil,Brasil,C2,"baixa conectividade, baixa infraestrutura social",1917,34.4165
+regiao,Norte,C1,"alta conectividade, alta infraestrutura social",17,3.77778
+regiao,Norte,C1,"alta conectividade, baixa infraestrutura social",76,16.8889
+regiao,Norte,C1,"baixa conectividade, alta infraestrutura social",3,0.666667
+regiao,Norte,C1,"baixa conectividade, baixa infraestrutura social",354,78.6667
+regiao,Norte,C2,"alta conectividade, alta infraestrutura social",18,4
+regiao,Norte,C2,"alta conectividade, baixa infraestrutura social",106,23.5556
+regiao,Norte,C2,"baixa conectividade, alta infraestrutura social",2,0.444444
+regiao,Norte,C2,"baixa conectividade, baixa infraestrutura social",324,72
+regiao,Nordeste,C1,"alta conectividade, alta infraestrutura social",180,10.0334
+regiao,Nordeste,C1,"alta conectividade, baixa infraestrutura social",260,14.4928
+regiao,Nordeste,C1,"baixa conectividade, alta infraestrutura social",221,12.3188
+regiao,Nordeste,C1,"baixa conectividade, baixa infraestrutura social",1133,63.155
+regiao,Nordeste,C2,"alta conectividade, alta infraestrutura social",154,8.58417
+regiao,Nordeste,C2,"alta conectividade, baixa infraestrutura social",221,12.3188
+regiao,Nordeste,C2,"baixa conectividade, alta infraestrutura social",247,13.7681
+regiao,Nordeste,C2,"baixa conectividade, baixa infraestrutura social",1172,65.3289
+regiao,Sudeste,C1,"alta conectividade, alta infraestrutura social",1118,67.0264
+regiao,Sudeste,C1,"alta conectividade, baixa infraestrutura social",60,3.59712
+regiao,Sudeste,C1,"baixa conectividade, alta infraestrutura social",373,22.3621
+regiao,Sudeste,C1,"baixa conectividade, baixa infraestrutura social",117,7.01439
+regiao,Sudeste,C2,"alta conectividade, alta infraestrutura social",1025,61.4508
+regiao,Sudeste,C2,"alta conectividade, baixa infraestrutura social",51,3.05755
+regiao,Sudeste,C2,"baixa conectividade, alta infraestrutura social",466,27.9376
+regiao,Sudeste,C2,"baixa conectividade, baixa infraestrutura social",126,7.55396
+regiao,Sul,C1,"alta conectividade, alta infraestrutura social",571,47.9429
+regiao,Sul,C1,"alta conectividade, baixa infraestrutura social",247,20.7389
+regiao,Sul,C1,"baixa conectividade, alta infraestrutura social",126,10.5793
+regiao,Sul,C1,"baixa conectividade, baixa infraestrutura social",247,20.7389
+regiao,Sul,C2,"alta conectividade, alta infraestrutura social",571,47.9429
+regiao,Sul,C2,"alta conectividade, baixa infraestrutura social",302,25.3568
+regiao,Sul,C2,"baixa conectividade, alta infraestrutura social",126,10.5793
+regiao,Sul,C2,"baixa conectividade, baixa infraestrutura social",192,16.1209
+regiao,Centro-Oeste,C1,"alta conectividade, alta infraestrutura social",135,28.9079
+regiao,Centro-Oeste,C1,"alta conectividade, baixa infraestrutura social",120,25.6959
+regiao,Centro-Oeste,C1,"baixa conectividade, alta infraestrutura social",41,8.77944
+regiao,Centro-Oeste,C1,"baixa conectividade, baixa infraestrutura social",171,36.6167
+regiao,Centro-Oeste,C2,"alta conectividade, alta infraestrutura social",149,31.9058
+regiao,Centro-Oeste,C2,"alta conectividade, baixa infraestrutura social",188,40.257
+regiao,Centro-Oeste,C2,"baixa conectividade, alta infraestrutura social",27,5.78158
+regiao,Centro-Oeste,C2,"baixa conectividade, baixa infraestrutura social",103,22.0557
+porte,até 20 mil,C1,"alta conectividade, alta infraestrutura social",1066,27.6094
+porte,até 20 mil,C1,"alta conectividade, baixa infraestrutura social",470,12.173
+porte,até 20 mil,C1,"baixa conectividade, alta infraestrutura social",711,18.4149
+porte,até 20 mil,C1,"baixa conectividade, baixa infraestrutura social",1614,41.8026
+porte,até 20 mil,C2,"alta conectividade, alta infraestrutura social",1040,26.936
+porte,até 20 mil,C2,"alta conectividade, baixa infraestrutura social",666,17.2494
+porte,até 20 mil,C2,"baixa conectividade, alta infraestrutura social",737,19.0883
+porte,até 20 mil,C2,"baixa conectividade, baixa infraestrutura social",1418,36.7262
+porte,20 mil a 100 mil,C1,"alta conectividade, alta infraestrutura social",690,49.6403
+porte,20 mil a 100 mil,C1,"alta conectividade, baixa infraestrutura social",245,17.6259
+porte,20 mil a 100 mil,C1,"baixa conectividade, alta infraestrutura social",53,3.81295
+porte,20 mil a 100 mil,C1,"baixa conectividade, baixa infraestrutura social",402,28.9209
+porte,20 mil a 100 mil,C2,"alta conectividade, alta infraestrutura social",612,44.0288
+porte,20 mil a 100 mil,C2,"alta conectividade, baixa infraestrutura social",161,11.5827
+porte,20 mil a 100 mil,C2,"baixa conectividade, alta infraestrutura social",131,9.42446
+porte,20 mil a 100 mil,C2,"baixa conectividade, baixa infraestrutura social",486,34.964
+porte,100 mil a 500 mil,C1,"alta conectividade, alta infraestrutura social",227,81.6547
+porte,100 mil a 500 mil,C1,"alta conectividade, baixa infraestrutura social",45,16.1871
+porte,100 mil a 500 mil,C1,"baixa conectividade, alta infraestrutura social",0,0
+porte,100 mil a 500 mil,C1,"baixa conectividade, baixa infraestrutura social",6,2.15827
+porte,100 mil a 500 mil,C2,"alta conectividade, alta infraestrutura social",227,81.6547
+porte,100 mil a 500 mil,C2,"alta conectividade, baixa infraestrutura social",38,13.6691
+porte,100 mil a 500 mil,C2,"baixa conectividade, alta infraestrutura social",0,0
+porte,100 mil a 500 mil,C2,"baixa conectividade, baixa infraestrutura social",13,4.67626
+porte,acima de 500 mil,C1,"alta conectividade, alta infraestrutura social",38,92.6829
+porte,acima de 500 mil,C1,"alta conectividade, baixa infraestrutura social",3,7.31707
+porte,acima de 500 mil,C1,"baixa conectividade, alta infraestrutura social",0,0
+porte,acima de 500 mil,C1,"baixa conectividade, baixa infraestrutura social",0,0
+porte,acima de 500 mil,C2,"alta conectividade, alta infraestrutura social",38,92.6829
+porte,acima de 500 mil,C2,"alta conectividade, baixa infraestrutura social",3,7.31707
+porte,acima de 500 mil,C2,"baixa conectividade, alta infraestrutura social",0,0
+porte,acima de 500 mil,C2,"baixa conectividade, baixa infraestrutura social",0,0

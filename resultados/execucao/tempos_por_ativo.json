@@ -1,0 +1,21 @@
+{
+ "dim_indicador": 0.0,
+ "padronizado_dim_municipio": 0.1,
+ "dim_municipio": 0.0,
+ "padronizado_anatel": 0.1,
+ "padronizado_censo": 0.7,
+ "padronizado_cnes": 316.1,
+ "padronizado_inep": 33.3,
+ "padronizado_uso_ocasional": 0.4,
+ "fato_indicador_municipal": 0.3,
+ "carga_postgres": 4.8,
+ "completude": 0.0,
+ "indicadores_largo": 0.0,
+ "iis": 0.0,
+ "municipios_excluidos": 0.0,
+ "sensibilidade": 0.1,
+ "quadrantes": 0.1,
+ "base_analitica": 0.1,
+ "tabelas_resultados": 0.7,
+ "figuras_resultados": 10.1
+}
